@@ -10,12 +10,12 @@ The following outlines what BHoM type that corresponds to each of the SAP2000 ty
 
 |BHoM type | SAP type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
-| Bar         | Frame:<ul><li> Beam </li><li> Brace</li><li> Column</li></ul>  | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Bar         | Frame | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Node        | Joint Object|  | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> [ ] Delete </li></ul>  | 
 | FeMesh      | AreaElement |  | <ul><li>[ ] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | RigidLink   | Link            |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| Panel | Floor<br>Wall</br>| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| Diaphragm (ETABS_oM) | Diaphragm</br>| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Panel | Area | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+
 
 
 ## Properties
@@ -69,7 +69,7 @@ will be lost when creating these parametric sections.
 
 |BHoM Type | SAP Type | Notes | Implementation |
 |:---------|:------------|:------|:---------------|
-| Loadcase           | Load Pattern | Loadcase name must be unique. Can not share name with another Loadcase. | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Loadcase           | <ul><li>Load Pattern</li><li>Load Case</li><lu> | Loadcase name must be unique. Can not share name with another Loadcase. | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | LoadCombination    | Load Combination | LoadCombination name must be unique. Can not share name with another LoadCombination. | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | GravityLoad        | Self Weight Multiplier | Self Weight Multiplier is applied to all objects per load case. | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointLoad         | Joint Load |         | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
