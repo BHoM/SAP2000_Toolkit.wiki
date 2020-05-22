@@ -10,11 +10,11 @@ The following outlines what BHoM type that corresponds to each of the SAP2000 ty
 
 |BHoM type | SAP type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
-| `BH.oM.Structure.Elements.Bar`         | `FrameObj` | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| Node        | Joint Object|  | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> [ ] Delete </li></ul>  | 
-| FeMesh      | AreaElement |  | <ul><li>[ ] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| RigidLink   | Link            |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| Panel | Area | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `BH.oM.Structure.Elements.Bar`         | `FrameObj`  |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>     | 
+| `BH.oM.Structure.Elements.Node`        | `JointObj`  |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> [ ] Delete </li></ul>    | 
+| `BH.oM.Structure.Elements.FEMesh`      | _Not Implemented_   |  | <ul><li>[ ] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>     | 
+| `BH.oM.Structure.Elements.RigidLink`   | `LinkObj`   |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `BH.oM.Structure.Elements.Panel`       | `AreaObj`   |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 
 
