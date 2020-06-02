@@ -12,8 +12,8 @@ The following outlines what BHoM type that corresponds to each of the SAP2000 ty
 |:-----------|:----------|:---------|:---|
 | `Bar`         | `Frame`  |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>     | 
 | `Node`        | `Joint`  |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> [ ] Delete </li></ul>    | 
-| `FEMesh`      | _Not Implemented_   |  | <ul><li>[ ] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>     | 
-| `RigidLink`   | `Link`   |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `FEMesh`      | _Not Implemented_   |  | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>     | 
+| `RigidLink`   | `Link`   |`Does not process stiffness properties`  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | `Panel`       | `Area`   | `Must have a property`| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 
