@@ -71,7 +71,7 @@ will be lost when creating these parametric sections.
 |:---------|:------------|:------|:---------------|
 | Loadcase           | <ul><li>Load Pattern</li><li>Load Case</li><lu> | Loadcase name must be unique. Can not share name with another Loadcase. | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | LoadCombination    | Load Combination | LoadCombination name must be unique. Can not share name with another LoadCombination. | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| GravityLoad        | Self Weight Multiplier | Self Weight Multiplier is applied to all objects per load case. | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| GravityLoad        | Self Weight Multiplier | Self Weight Multiplier is applied to all objects per load case. Only one load case should be used. | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointLoad         | Joint Load |         | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointDisplacement  |  |   | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointAcceleration  | _Not Supported_ |   | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
