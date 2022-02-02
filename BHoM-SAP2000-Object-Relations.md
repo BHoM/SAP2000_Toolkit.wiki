@@ -8,34 +8,34 @@ The following outlines what BHoM type that corresponds to each of the SAP2000 ty
 
 ## Elements
 
-|BHoM type | SAP type | Notes | Implementation |
-|:-----------|:----------|:---------|:---|
-| `Bar`         | `Frame`  |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>     | 
-| `Node`        | `Joint`  |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li> [ ] Delete </li></ul>    | 
-| `FEMesh`      | _Not Implemented_   |  | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>     | 
-| `RigidLink`   | `Link`   |Does not process stiffness properties  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| `Panel`       | `Area`   | Must have a property| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+|BHoM type      | SAP type          | Notes    | Implementation |
+|:-----------   |:----------        |:---------|:---|
+| `Bar`         | Frame Object      |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>     | 
+| `Node`        | Joint Object      |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> [x] Delete </li></ul>    | 
+| `FEMesh`      | _Not Implemented_ |  | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>     | 
+| `RigidLink`   | Link  Object      |Does not process stiffness properties. Links with multiple secondary nodes are split into multiple links.  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
+| `Panel`       | Area  Object      |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
 
 
 
 ## Properties
 
-|BHoM type | SAP type | Notes | Implementation |
+|BHoM type   | SAP type  | Notes    | Implementation |
 |:-----------|:----------|:---------|:---|
-| Material | Material | SAP does not support all types of material (Timber), materials of those types will be created as `NoDesign` and read as either `GenericIsotropicMaterial` or `GenericOrthotropicMaterial` |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| SteelSection | Frame Property | see [Section Properties](#Section-Properties) for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| ConcreteSection | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| AluminiumSection | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| TimberSection | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| GenericSection | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| ExplicitSection | General Frame Section Property | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| CableSection | _Not Implemented_ |  |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| CompositeSection | _Not Implemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| ConstantThickness | <ul><li>Wall (specified)</li><li> Slab</li></ul> | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| LoadingPanelProperty | _Not Implemented_ | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| Waffle | Waffle | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| Ribbed | Ribbed | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| LinkConstraint | Link Property | Linear only | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `Material` | Material | SAP does not support all types of material (Timber), materials of those types will be created as `NoDesign` and read as either `GenericIsotropicMaterial` or `GenericOrthotropicMaterial` |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `SteelSection` | Frame Property | see [Section Properties](#Section-Properties) for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `ConcreteSection` | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `AluminiumSection` | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `TimberSection` | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `GenericSection` | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `ExplicitSection` | General Frame Section Property | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `CableSection` | _Not Implemented_ |  |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `CompositeSection` | _Not Implemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `ConstantThickness` | Area Object | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
+| `LoadingPanelProperty` | _Not Implemented_ | | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `Waffle` | _Not Implemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `Ribbed` | _Not Implemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `LinkConstraint` | Link Property | Linear only | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
 
 ### Section Properties
 
@@ -49,20 +49,20 @@ will be lost when creating these parametric sections.
 
 |BHoM Type | SAP Type | Notes | Implementation |
 |:---|:---|:---|:---|
-| AngleProfile     | <ul><li>Angle</li><li>Steel Angle</li><li>Concrete L</li></ul> |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BoxProfile       | Tube      |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| ChannelProfile   | Channel   |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| CircleProfile    | Circle    |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| FabricatedBoxProfile | Tube  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| FabricatedISectionProfile | I-Section |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul> |
-| FreeFormProfile                 | _Not Implemented_ |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| GeneralisedFabricatedBoxProfile | _Not Implemented_ |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
-| ISectionProfile| I-Section   |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| KiteProfile                     | _Not Supported_ |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| RectangleProfile | Rectangle |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
-| TSectionProfile  | <ul><li>Tee</li><li>Steel Tee</li><li>Concrete Tee</li></ul> |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| TubeProfile      | Pipe      |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| ZSectionProfile                 | _Not Implemented_ |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `AngleProfile`     | <ul><li>Angle</li><li>Steel Angle</li><li>Concrete L</li></ul> |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `BoxProfile`       | Tube              |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `ChannelProfile`   | Channel           |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `CircleProfile`    | Circle            |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `FabricatedBoxProfile` | Tube          |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `FabricatedISectionProfile` | I-Section|   |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul> |
+| `FreeFormProfile`  | _Not Implemented_ |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `GeneralisedFabricatedBoxProfile` | _Not Implemented_ |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
+| `ISectionProfile`  | I-Section         |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `KiteProfile`      | _Not Supported_   |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `RectangleProfile` | Rectangle         |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  |  
+| `TSectionProfile`  | <ul><li>Tee</li><li>Steel Tee</li><li>Concrete Tee</li></ul> |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[ ] Delete </li></ul>  | 
+| `TubeProfile`      | Pipe              |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| `ZSectionProfile`  | Cold form Z       |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 
 
 ## Loading
