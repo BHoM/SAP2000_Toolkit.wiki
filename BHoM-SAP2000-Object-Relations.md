@@ -69,35 +69,38 @@ will be lost when creating these parametric sections.
 
 |BHoM Type | SAP Type | Notes | Implementation |
 |:---------|:------------|:------|:---------------|
-| Loadcase           | <ul><li>Load Pattern</li><li>Load Case</li><lu> | Loadcase name must be unique. Can not share name with another Loadcase. | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| LoadCombination    | Load Combination | LoadCombination name must be unique. Can not share name with another LoadCombination. | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| GravityLoad        | Self Weight Multiplier | Self Weight Multiplier is applied to all objects per load case. Only one gravity load per load case should be used. | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| PointLoad         | Joint Load |         | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| PointDisplacement  |  |   | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| PointAcceleration  | _Not Supported_ |   | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| PointVelocity      | _Not Supported_ |   | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BarUniformlyDistributedLoad   | Frame Load - Distributed |    | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BarVaryingDistributedLoad     | Frame Load - Distributed |    | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BarPointLoad       | Frame Load - Point |  Not Implemented | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BarPrestressLoad   | _Not Supported_ | Not Implemented | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BarTemperatureLoad | Frame Load - Temperature | Not Implemented  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| AreaUniformalyDistributedLoad | Shell Load - Uniform|       | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| AreaTemperatureLoad           | Shell Load - Temperature | Not Implemented| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| MassSource         | Mass Source | Global | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `Loadcase`           | <ul><li>Load Pattern</li><li>Load Case</li><lu> | `Loadcase` name must be unique. A load Pattern and corresponding Load Case will be created.                             | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
+| `LoadCombination`    | Load Combination | LoadCombination name must be unique.                             Can not share name with another LoadCombination.                             | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
+| `GravityLoad`        | Self Weight Multiplier | Self Weight Multiplier is applied to all objects per load case. Only one gravity load per load case should be used.                         | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `PointLoad`          | Joint Load      |   | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `PointDisplacement`  | Joint Displacement| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `PointAcceleration`  | Joint Acceleration| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `PointVelocity`      | Joint Velocity  |   | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `BarUniformlyDistributedLoad`   | Frame Load - Distributed                                                                                                                                   |                                            | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `BarVaryingDistributedLoad`     | Frame Load - Distributed                                                                                                                          |                                            | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `BarPointLoad`       | Frame Load - Point                                                                                                                                       |                                            | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `BarPrestressLoad`   | Frame Load - Target Force                                                                                                                                              |                                            | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `BarDifferentialTemperatureLoad` | Frame Load - Temperature                                                                                                     |                                            | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `BarUniformTemperatureLoad`      | Frame Load - Temperature                                                                                                     |                                            | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
+| `AreaUniformlyDistributedLoad` | Shell Load - Uniform                                                                                                    |                                            | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `AreaUniformTemperatureLoad`| Shell Load - Temperature                                                                                                                  |                                            | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| `MassSource`       | _Not Implemented_ |   | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Results
 
-|BHoM Type | SAP Type | Default Axis |Notes | Implementation |
-|:-----------|:----------|:---------|:---|:---|
-| NodeReaction     | Support/Spring Reactions  | Global | | <ul><li>[x] Read </li></ul>  | 
-| NodeDisplacement | Joint displacement | Global | | <ul><li>[x] Read </li></ul>  | 
-| BarForce         | Frame force  | Local  | | <ul><li>[x] Read </li></ul>  | 
-| BarDeformation   | _Not Implemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
-| BarDisplacement   | Joint displacement | Global | Displacements extracted on all calculation nodes along the bar. No control over number of points extracted during load read. | <ul><li>[x] Read </li></ul>  | 
-| BarStress        | _Not Implemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
-| BarStrain        | _Not Implemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
-| MeshForce        | Shell force | Local  | | <ul><li>[x] Read </li></ul>  | 
-| MeshDisplacement | Joint displacement | Global  | | <ul><li>[x] Read </li></ul>  | 
-| MeshStress        | Shell stress | Local  | Results in top and bottom layers always returned. No control over result layer is currently possible. | <ul><li>[x] Read </li></ul>  | 
-| GlobalReactions  | Base reactions | Global | | <ul><li>[x] Read </li></ul>  | 
-| ModalDynamics    | Modal participating mass ratios | Global | | <ul><li>[x] Read </li></ul>  | 
+|BHoM Type           | SAP Type            | Default Axis |Notes  | Implementation               |
+|:-----------        |:----------                |:-------|:---   |:---                          |
+| `NodeReaction`     | Support/Spring Reactions  | Global |       | <ul><li>[x] Read </li></ul>  | 
+| `NodeDisplacement` | Joint displacement        | Global |       | <ul><li>[x] Read </li></ul>  |
+| `NodeVelocity`     | _Not Implemented_         | -      |       | <ul><li>[ ] Read </li></ul>  |
+| `NodeAcceleration` | _Not Implemented_         | -      |       | <ul><li>[ ] Read </li></ul>  | 
+| `BarForce`         | Frame force               | Local  |       | <ul><li>[x] Read </li></ul>  | 
+| `BarDeformation`   | _Not Supported_           | -      |       | <ul><li>[ ] Read </li></ul>  | 
+| `BarDisplacement`  | Joint displacement        | Global | Displacements extracted on all calculation nodes along the bar.                                       No control over number of points extracted during load read.      | <ul><li>[x] Read </li></ul>  | 
+| `BarStress`        | _Not Implemented_         | -      |       | <ul><li>[ ] Read </li></ul>  | 
+| `BarStrain`        | _Not Implemented_         | -      |       | <ul><li>[ ] Read </li></ul>  | 
+| `MeshForce`        | Shell force               | Local  |       | <ul><li>[x] Read </li></ul>  | 
+| `MeshDisplacement` | Joint displacement        | Global |       | <ul><li>[x] Read </li></ul>  | 
+| `MeshStress`       | Shell stress              | Local  | Results in top and bottom layers always returned.                                                          No control over result layer is currently possible.               | <ul><li>[x] Read </li></ul>  | 
+| `GlobalReactions`  | Base reactions            | Global |       | <ul><li>[x] Read </li></ul>  | 
+| `ModalDynamics`    | Modal participating mass ratios | Global | | <ul><li>[x] Read </li></ul>  | 
